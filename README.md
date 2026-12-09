@@ -6,7 +6,7 @@ iOS / Shopify / LINE / Webアプリを作っています。
 
 | | プロダクト | 概要 | リンク |
 | --- | --- | --- | --- |
-| <img src="https://kima-7jx.pages.dev/images/wa-icon.png" alt="" width="48"> | わかるまで | 算数の文章題を撮影すると、AIがヒントを出し、小学生が一歩ずつ解き進めるのを助けるアプリです。 | [紹介ページ](https://kima-7jx.pages.dev/wakarumade) · [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401?l=en-US) |
+| <img src="https://kima-7jx.pages.dev/images/wa-icon.png" alt="" width="48"> | わかるまで | 算数の文章題を撮影すると、AIがヒントを出し、小学生が一歩ずつ解き進めるのを助けるアプリです。 | [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401?l=en-US) |
 | <img src="https://kima-7jx.pages.dev/images/po.png" alt="" width="48"> | Pocket Shiroiro | 白色申告に向けて、収入・支出・レシートを自分のNotionに記録できるアプリです。 | [App Store](https://apps.apple.com/jp/app/pocket-shiroiro/id6777675053) |
 | <img src="https://kima-7jx.pages.dev/images/popo.png" alt="" width="48"> | Pocket Aoiro | 青色申告に向けた日々の取引を記録し、レシートや領収書を読み取って自分のNotionに保存できるアプリです。 | [App Store](https://apps.apple.com/jp/app/pocket-aoiro/id6795358884) |
 | <img src="https://kima-7jx.pages.dev/images/kanri.png" alt="" width="48"> | Coaching Company（管理業務主任者コーチ） | 過去問で管理業務主任者試験の学習を進められるWebサービスです。 | [サービスサイト](https://coaching-company-next.pages.dev/) |
