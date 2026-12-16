@@ -21,15 +21,15 @@ An SI is a detailed shipping document created by the exporter—used like a trac
 
 # **📌 Table of Contents**
 
-- [Step 1: Upload Shipping Documents](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Step 2: View Incoming Shipments](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Step 3: Review & Edit Details](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Product View & Chart Features](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [About OCR Uploads](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Paid Plans](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Frequently Asked Questions (FAQ)](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Troubleshooting](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
-- [Contact & Support](Track%20To%20Inventory%20-%20User%20Guide%20217c3eba44cb80ffa65ce7df3fde3cf8.md)
+- Step 1: Upload Shipping Documents
+- Step 2: View Incoming Shipments
+- Step 3: Review & Edit Details
+- Product View & Chart Features
+- About OCR Uploads
+- Paid Plans
+- Frequently Asked Questions (FAQ)
+- Troubleshooting
+- Contact & Support
 
 ---
 
@@ -255,15 +255,15 @@ and helps your business scale with efficiency and automation.
 
 ## 📌 目次（クリックでジャンプ）
 
-- [Step 1: 配送書類をアップロード](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [Step 2: 配送リストで一覧確認](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [Step 3: 詳細情報を確認・編集](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [商品別ビューとチャート機能](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [OCR画像アップロードについて](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [有料プランについて](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [よくある質問（FAQ）](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [トラブルシューティング](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
-- [お問い合わせ・サポート窓口](Track%20To%20Inventory%20%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88User%20Guide%EF%BC%89%20211c3eba44cb803dbc79f9a485bc8342.md)
+- Step 1: 配送書類をアップロード
+- Step 2: 配送リストで一覧確認
+- Step 3: 詳細情報を確認・編集
+- 商品別ビューとチャート機能
+- OCR画像アップロードについて
+- 有料プランについて
+- よくある質問（FAQ）
+- トラブルシューティング
+- お問い合わせ・サポート窓口
 
 ---
 
