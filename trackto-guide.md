@@ -6,7 +6,6 @@
 
 # Track To Inventory - User Guide
 
-[🌐日本語サイトはこちらへ→[Track To Inventory 取扱説明書]](https://app.notion.com/p/Track-To-Inventory-User-Guide-211c3eba44cb803dbc79f9a485bc8342?pvs=21)
 
 # **📦 Track To Inventory - User Guide**
 
@@ -245,7 +244,6 @@ and helps your business scale with efficiency and automation.
 
 # Track To Inventory 取扱説明書（User Guide）
 
-[🌐FOR ENGLISH→For English → [Track To Inventory User Guide (EN)]](https://app.notion.com/p/Track-To-Inventory-User-Guide-217c3eba44cb80ffa65ce7df3fde3cf8?pvs=21)
 
 # Track To Inventory 取扱説明書（ユーザーガイド）
 
