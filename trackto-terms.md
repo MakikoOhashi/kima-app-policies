@@ -4,7 +4,6 @@
 
 ## English
 
-[日本語版はこちら→利用規約（Terms of Service）](/214c3eba44cb80de8a47c56ab6f76477?pvs=25)
 
 
 
